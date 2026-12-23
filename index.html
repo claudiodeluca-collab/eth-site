@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethereum (ETH) — ERC-20 токен</title>
+<style>
+ *{box-sizing:border-box}
+ body{margin:0;font:16px/1.6 system-ui,-apple-system,sans-serif;background:#0b0e13;color:#e7e7e7}
+ .wrap{max-width:680px;margin:0 auto;padding:40px 20px 60px}
+ header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+ h1{font-size:26px;margin:0}
+ .sub{color:#8b949e;font-size:14px;margin-top:2px}
+ p{color:#b9c1cc}
+ .box{background:#12171f;border:1px solid #1f2732;border-radius:12px;padding:16px;margin:24px 0}
+ .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#8b949e;margin-bottom:8px}
+ code{font-family:ui-monospace,monospace;font-size:13px;word-break:break-all;color:#e7e7e7}
+ button{background:#1f6feb;color:#fff;border:0;border-radius:8px;padding:10px 14px;font-size:14px;cursor:pointer;margin-top:12px}
+ .chart{width:100%;height:380px;border:0;border-radius:12px;overflow:hidden;background:#0e1117}
+ .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+ .links a{color:#4c9aff;text-decoration:none;font-size:14px;border:1px solid #1f2732;padding:8px 12px;border-radius:8px}
+ footer{margin-top:36px;font-size:12px;color:#6b7280;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="32" fill="#161b22"/>
+      <path d="M32 12 44 32 32 39 20 32z" fill="#e3b341"/>
+      <path d="M32 43 44 36 32 52 20 36z" fill="#e3b341" opacity=".7"/>
+    </svg>
+    <div>
+      <h1>Ethereum (ETH)</h1>
+      <div class="sub">ERC-20 · сеть Ethereum</div>
+    </div>
+  </header>
+
+  <p>Ethereum — токен стандарта ERC-20 в сети Ethereum. Торгуется на PancakeSwap в паре с WETH.</p>
+
+  <div class="box">
+    <div class="lbl">Адрес контракта</div>
+    <code id="ca">0x25477b542d49671dEcbeFDEFc347ea5552751c97</code>
+    <br>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('ca').textContent);this.textContent='Скопировано'">Копировать адрес</button>
+  </div>
+
+  <div class="lbl">График</div>
+  <iframe class="chart" src="https://dexscreener.com/ethereum/0x8D755599CDb02b0Bf87D40cD04eb181aE44d0AD2?embed=1&theme=dark&trades=0&info=0" loading="lazy"></iframe>
+
+  <div class="links">
+    <a href="https://pancakeswap.finance/swap?outputCurrency=0x25477b542d49671dEcbeFDEFc347ea5552751c97" target="_blank" rel="noopener">Купить на PancakeSwap</a>
+    <a href="https://dexscreener.com/ethereum/0x8D755599CDb02b0Bf87D40cD04eb181aE44d0AD2" target="_blank" rel="noopener">DexScreener</a>
+    <a href="https://etherscan.io/token/0x25477b542d49671dEcbeFDEFc347ea5552751c97" target="_blank" rel="noopener">Etherscan</a>
+  </div>
+
+  <footer>Контракт верифицирован на Etherscan. Токен не является официальным эфиром, тикер совпадает.</footer>
+</div>
+</body>
+</html>
